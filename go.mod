@@ -3,11 +3,11 @@ module github.com/MarkRosemaker/gorepo
 go 1.27.0
 
 require (
-	github.com/MarkRosemaker/ghrepo v0.0.0-20261202050420-0d0d7d27b070
-	github.com/MarkRosemaker/golangci-json v0.0.0-20261127002025-3ac070bdf148
+	github.com/MarkRosemaker/ghrepo v0.0.0-20261202170319-61cc2d19b95d
+	github.com/MarkRosemaker/golangci-json v0.0.0-20261202170444-1471e4a17568
 	github.com/golangci/golangci-lint/v2 v2.15.0
 	github.com/google/go-github/v80 v80.0.0
-	github.com/spf13/afero v1.15.0
+	github.com/spf13/afero v1.16.1
 	github.com/spf13/viper v1.21.0
 	golang.org/x/mod v0.43.0
 	golang.org/x/oauth2 v0.38.0
