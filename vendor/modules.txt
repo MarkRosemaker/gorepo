@@ -1,4 +1,4 @@
-# github.com/MarkRosemaker/ghrepo v0.0.0-20261127001944-49c29eaa21c0
+# github.com/MarkRosemaker/ghrepo v0.0.0-20261202050420-0d0d7d27b070
 ## explicit; go 1.26.0
 github.com/MarkRosemaker/ghrepo
 # github.com/MarkRosemaker/golangci-json v0.0.0-20261127002025-3ac070bdf148
@@ -103,7 +103,7 @@ github.com/go-git/go-billy/v6/helper/polyfill
 github.com/go-git/go-billy/v6/memfs
 github.com/go-git/go-billy/v6/osfs
 github.com/go-git/go-billy/v6/util
-# github.com/go-git/go-git/v6 v6.0.0-beta.1
+# github.com/go-git/go-git/v6 v6.0.0-beta.2
 ## explicit; go 1.26.0
 github.com/go-git/go-git/v6
 github.com/go-git/go-git/v6/config
@@ -114,6 +114,7 @@ github.com/go-git/go-git/v6/internal/reference
 github.com/go-git/go-git/v6/internal/repository
 github.com/go-git/go-git/v6/internal/revision
 github.com/go-git/go-git/v6/internal/sharedfile
+github.com/go-git/go-git/v6/internal/sync
 github.com/go-git/go-git/v6/internal/transport
 github.com/go-git/go-git/v6/internal/url
 github.com/go-git/go-git/v6/plumbing
@@ -160,7 +161,6 @@ github.com/go-git/go-git/v6/utils/merkletrie/filesystem
 github.com/go-git/go-git/v6/utils/merkletrie/index
 github.com/go-git/go-git/v6/utils/merkletrie/internal/frame
 github.com/go-git/go-git/v6/utils/merkletrie/noder
-github.com/go-git/go-git/v6/utils/sync
 github.com/go-git/go-git/v6/utils/trace
 github.com/go-git/go-git/v6/x/fdpool
 github.com/go-git/go-git/v6/x/plugin
