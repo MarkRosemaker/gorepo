@@ -3,9 +3,9 @@ module github.com/MarkRosemaker/gorepo
 go 1.27.0
 
 require (
-	github.com/MarkRosemaker/ghrepo v0.0.0-20261208230516-df90b2cda61a
-	github.com/MarkRosemaker/golangci-json v0.0.0-20261208230605-941b8bfc082e
-	github.com/golangci/golangci-lint/v2 v2.15.0
+	github.com/MarkRosemaker/ghrepo v0.0.0-20261209150723-1eaaedc4d715
+	github.com/MarkRosemaker/golangci-json v0.0.0-20261209150757-60347566493a
+	github.com/golangci/golangci-lint/v2 v2.16.0
 	github.com/google/go-github/v80 v80.0.0
 	github.com/spf13/afero v1.16.1
 	github.com/spf13/viper v1.21.0
@@ -46,6 +46,6 @@ require (
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/net v0.64.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 )
