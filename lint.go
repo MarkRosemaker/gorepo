@@ -43,10 +43,10 @@ func (r Repository) golangCILint(ctx context.Context, fix bool, linters *config.
 		}
 		defer os.Remove(tmp.Name()) //nolint:errcheck
 
-		if err := writeConfig(tmp, *linters); err != nil {
+		// close before golangci-lint reads it, and before the deferred remove, which Windows refuses on an open file
+		if err := errors.Join(writeConfig(tmp, *linters), tmp.Close()); err != nil {
 			return err
 		}
-		defer tmp.Close()
 
 		args = append(args, "-c", tmp.Name())
 	}
