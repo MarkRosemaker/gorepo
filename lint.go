@@ -31,7 +31,8 @@ func (r Repository) GolangCILintWithLinters(ctx context.Context, fix bool, setti
 }
 
 func (r Repository) golangCILint(ctx context.Context, fix bool, linters *config.Linters) error {
-	args := []string{"run"}
+	// waits for another golangci-lint on this machine rather than giving up after five seconds
+	args := []string{"run", "--allow-serial-runners"}
 	if fix {
 		args = append(args, "--fix")
 	}
