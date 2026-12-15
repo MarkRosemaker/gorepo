@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/MarkRosemaker/ghrepo v0.0.0-20261214170317-c3fc211b0f76
-	github.com/MarkRosemaker/golangci-json v0.0.0-20261214170401-41c179aa73b2
+	github.com/MarkRosemaker/golangci-json v0.0.0-20261215110437-8b4ce66b71d2
 	github.com/golangci/golangci-lint/v2 v2.16.0
 	github.com/google/go-github/v80 v80.0.0
 	github.com/spf13/afero v1.16.1
@@ -40,7 +40,7 @@ require (
 	github.com/sirupsen/logrus v1.10.2 // indirect
 	github.com/spf13/cast v1.10.0 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
-	github.com/stretchr/objx v0.8.0 // indirect
+	github.com/stretchr/objx v0.9.0 // indirect
 	github.com/stretchr/testify v1.12.1 // indirect
 	github.com/subosito/gotenv v1.6.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect

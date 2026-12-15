@@ -1,7 +1,7 @@
 # github.com/MarkRosemaker/ghrepo v0.0.0-20261214170317-c3fc211b0f76
 ## explicit; go 1.26.0
 github.com/MarkRosemaker/ghrepo
-# github.com/MarkRosemaker/golangci-json v0.0.0-20261214170401-41c179aa73b2
+# github.com/MarkRosemaker/golangci-json v0.0.0-20261215110437-8b4ce66b71d2
 ## explicit; go 1.27.0
 github.com/MarkRosemaker/golangci-json
 # github.com/Masterminds/semver/v3 v3.5.0
@@ -245,7 +245,7 @@ github.com/spf13/viper/internal/encoding/json
 github.com/spf13/viper/internal/encoding/toml
 github.com/spf13/viper/internal/encoding/yaml
 github.com/spf13/viper/internal/features
-# github.com/stretchr/objx v0.8.0
+# github.com/stretchr/objx v0.9.0
 ## explicit; go 1.25
 github.com/stretchr/objx
 # github.com/stretchr/testify v1.12.1

@@ -1,7 +1,7 @@
 github.com/MarkRosemaker/ghrepo v0.0.0-20261214170317-c3fc211b0f76 h1:5QSR6DYpfgegnb+sIeFMk2+hy0UhtM3DIM23TtDoMN8=
 github.com/MarkRosemaker/ghrepo v0.0.0-20261214170317-c3fc211b0f76/go.mod h1:62XtjsOw/mijj/UcfQtZhEkuZiU6yZOhCGeBBUkb9F4=
-github.com/MarkRosemaker/golangci-json v0.0.0-20261214170401-41c179aa73b2 h1:w3Op4DzFqfGetJGimFWdoyB7Z3Q1JoA/ZMC2GEnBaMM=
-github.com/MarkRosemaker/golangci-json v0.0.0-20261214170401-41c179aa73b2/go.mod h1:eKL2ek7sy0dcADOOxzYcJWAleOOu+Hi7TgRukawTEWE=
+github.com/MarkRosemaker/golangci-json v0.0.0-20261215110437-8b4ce66b71d2 h1:GDVKaU1PbXN9OuHJ350EZvGdgXX6lFeaTBEPGKtFiNY=
+github.com/MarkRosemaker/golangci-json v0.0.0-20261215110437-8b4ce66b71d2/go.mod h1:gPZ9fUemNjr7GT+CkrNJKJ392rLanQh/TO2DGV+hFQ0=
 github.com/Masterminds/semver/v3 v3.5.0 h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAwZ/2OOE=
 github.com/Masterminds/semver/v3 v3.5.0/go.mod h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM=
 github.com/Microsoft/go-winio v0.6.4 h1:kJF2pamtYCWXf0xAT8sAkwKC0pMl2HYBrRPHAqyUc+g=
@@ -86,8 +86,8 @@ github.com/spf13/pflag v1.1.0/go.mod h1:McXfInJRrz4CZXVZOBLb0bTZqETkiAhM9Iw0y3An
 github.com/spf13/viper v1.21.0 h1:x5S+0EU27Lbphp4UKm1C+1oQO+rKx36vfCoaVebLFSU=
 github.com/spf13/viper v1.21.0/go.mod h1:P0lhsswPGWD/1lZJ9ny3fYnVqxiegrlNrEmgLjbTCAY=
 github.com/stretchr/objx v0.1.0/go.mod h1:HFkY916IF+rwdDfMAkV7OtwuqBVzrE8GR6GFx+wExME=
-github.com/stretchr/objx v0.8.0 h1:rm9oMkeprG/wHifkZP4EuDww9S0mvEaQ/p9cXTNT4cw=
-github.com/stretchr/objx v0.8.0/go.mod h1:xSzHnPHkdEv7vtgdQej8atlCuU1mdX+ELge8bn0hCsE=
+github.com/stretchr/objx v0.9.0 h1:+EFflNBnOG5nNwSw4GXXVbVnfc0zU09GwtoV+orkgOc=
+github.com/stretchr/objx v0.9.0/go.mod h1:xSzHnPHkdEv7vtgdQej8atlCuU1mdX+ELge8bn0hCsE=
 github.com/stretchr/testify v1.4.0/go.mod h1:j7eGeouHqKxXV5pUuKE4zz7dFj8WfuZ+81PSLYec5m4=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
