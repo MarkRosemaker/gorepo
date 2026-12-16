@@ -11,6 +11,7 @@ import (
 	"strings"
 
 	"github.com/MarkRosemaker/ghrepo"
+	"github.com/spf13/afero"
 )
 
 var reCover = regexp.MustCompile(`^total:\t+\(statements\)\t+([0-9]+.[0-9])%$`)
@@ -41,6 +42,16 @@ func (r *Repository) GoTestCover(ctx context.Context) (float64, error) {
 		execErr.Out = failures(execErr.Out)
 
 		return 0, execErr
+	}
+
+	// the fake a library generates for its users is no code of its own to test
+	profile, err := afero.ReadFile(r, coverFile)
+	if err != nil {
+		return 0, fmt.Errorf("reading the coverage profile: %w", err)
+	}
+
+	if err := afero.WriteFile(r, coverFile, WithoutFake(profile), 0o644); err != nil {
+		return 0, fmt.Errorf("writing the coverage profile: %w", err)
 	}
 
 	// get coverage from the go test

@@ -33,6 +33,29 @@ func TestGoTestCoverCountsEveryPackage(t *testing.T) {
 	}
 }
 
+// The fake a library generates for its users counts for nothing: lib's own code is all tested.
+func TestGoTestCoverLeavesTheFakeOut(t *testing.T) {
+	repo := newTestRepo(t)
+
+	writeFiles(t, repo, map[string]string{
+		"go.mod":                    goMod,
+		"lib/lib.go":                "package lib\n\nfunc Double(n int) int { return 2 * n }\n",
+		"lib/lib_test.go":           "package lib\n\nimport \"testing\"\n\nfunc TestDouble(t *testing.T) {\n\tif Double(2) != 4 {\n\t\tt.Fatal(Double(2))\n\t}\n}\n",
+		"lib/server.gen.go":         "package lib\n\nfunc Serve() int { return 1 }\n",
+		"lib/fake.gen.go":           "package lib\n\nfunc Fake() int { return 1 }\n",
+		"lib/libtest/client.gen.go": "package libtest\n\nfunc Client() int { return 1 }\n",
+	})
+
+	got, err := repo.GoTestCover(t.Context())
+	if err != nil {
+		t.Fatal(err)
+	}
+
+	if got != 100 {
+		t.Errorf("coverage = %v, want 100: only the fake is untested", got)
+	}
+}
+
 func TestGoTestCover(t *testing.T) {
 	half := map[string]string{
 		"go.mod":       goMod,
