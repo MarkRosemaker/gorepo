@@ -3,8 +3,8 @@ module github.com/MarkRosemaker/gorepo
 go 1.27.0
 
 require (
-	github.com/MarkRosemaker/ghrepo v0.0.0-20261215230307-e3a80a0b9091
-	github.com/MarkRosemaker/golangci-json v0.0.0-20261215230310-55513c3b9f0a
+	github.com/MarkRosemaker/ghrepo v0.0.0-20261216170452-9c1ed7738789
+	github.com/MarkRosemaker/golangci-json v0.0.0-20261216170527-a013258e8e84
 	github.com/golangci/golangci-lint/v2 v2.16.0
 	github.com/google/go-github/v80 v80.0.0
 	github.com/spf13/afero v1.16.1
