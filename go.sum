@@ -1,7 +1,7 @@
 github.com/MarkRosemaker/ghrepo v0.0.0-20261220001729-e9ed82209231 h1:sQnVJBIWPVwLVLTCZrKZOvZbL4h2Kxu4wL0TXdXFw0M=
 github.com/MarkRosemaker/ghrepo v0.0.0-20261220001729-e9ed82209231/go.mod h1:T3rOiBtDU3qO1OzTtoYCgTHCwJnT4Entx2oCxEfyeKI=
-github.com/MarkRosemaker/golangci-json v0.0.0-20261220001753-5908685fbb27 h1:4wrJYpTSkbWD7Uh7QLPNpnQezOChJWdr+BVQZNTP8fk=
-github.com/MarkRosemaker/golangci-json v0.0.0-20261220001753-5908685fbb27/go.mod h1:gPZ9fUemNjr7GT+CkrNJKJ392rLanQh/TO2DGV+hFQ0=
+github.com/MarkRosemaker/golangci-json v0.0.0-20261220110823-8280c27bc6fd h1:MQG8yAFLYWU2Nk8A+88yUt7Ax3+6gKtYAUc30U8JMKI=
+github.com/MarkRosemaker/golangci-json v0.0.0-20261220110823-8280c27bc6fd/go.mod h1:V7Ml8jrYXfU2gfHCnvBhJfaYYKwZrXKwVagw02Bzy80=
 github.com/Masterminds/semver/v3 v3.5.0 h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAwZ/2OOE=
 github.com/Masterminds/semver/v3 v3.5.0/go.mod h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM=
 github.com/Microsoft/go-winio v0.6.4 h1:kJF2pamtYCWXf0xAT8sAkwKC0pMl2HYBrRPHAqyUc+g=
@@ -34,8 +34,8 @@ github.com/go-git/go-git-fixtures/v6 v6.0.0-alpha.1.0.20261119064959-a5796c55ab4
 github.com/go-git/go-git-fixtures/v6 v6.0.0-alpha.1.0.20261119064959-a5796c55ab4e/go.mod h1:DvqXlJDOI/eY7inoU6CuBwNJjwHRJEcTHsJSoT41Wzc=
 github.com/go-git/go-git/v6 v6.0.0-beta.2 h1:xPClEAR83zK7f63A0YS+QnECgeQl+GvsAD7UkJKqDEo=
 github.com/go-git/go-git/v6 v6.0.0-beta.2/go.mod h1:U8gYDezgjxZN/TRHewlAXfwNUHGiH4GPW/kuPa/aCtg=
-github.com/go-viper/mapstructure/v2 v2.5.0 h1:vM5IJoUAy3d7zRSVtIwQgBj7BiWtMPfmPEgAXnvj1Ro=
-github.com/go-viper/mapstructure/v2 v2.5.0/go.mod h1:oJDH3BJKyqBA2TXFhDsKDGDTlndYOZ6rGS0BRZIxGhM=
+github.com/go-viper/mapstructure/v2 v2.6.0 h1:UMNJPL8AWYJALWOsrdHf90VZIHi0WB1ICFrIlbUrtWs=
+github.com/go-viper/mapstructure/v2 v2.6.0/go.mod h1:oJDH3BJKyqBA2TXFhDsKDGDTlndYOZ6rGS0BRZIxGhM=
 github.com/golangci/golangci-lint/v2 v2.16.0 h1:Er6YTUyprObczJMwYGBKo1VGQQL8SkVxeDUWCXrGnl8=
 github.com/golangci/golangci-lint/v2 v2.16.0/go.mod h1:IRqvgt685qzRI0lG0/hcBwzTW9Ibzc1wrLU+Ea6k6e4=
 github.com/google/go-cmp v0.6.0/go.mod h1:17dUlkBOakJ0+DkrSSNjCkIjxS6bF9zb3elmeNGIjoY=
