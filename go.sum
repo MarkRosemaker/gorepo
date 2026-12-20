@@ -1,7 +1,7 @@
-github.com/MarkRosemaker/ghrepo v0.0.0-20261220001729-e9ed82209231 h1:sQnVJBIWPVwLVLTCZrKZOvZbL4h2Kxu4wL0TXdXFw0M=
-github.com/MarkRosemaker/ghrepo v0.0.0-20261220001729-e9ed82209231/go.mod h1:T3rOiBtDU3qO1OzTtoYCgTHCwJnT4Entx2oCxEfyeKI=
-github.com/MarkRosemaker/golangci-json v0.0.0-20261220110823-8280c27bc6fd h1:MQG8yAFLYWU2Nk8A+88yUt7Ax3+6gKtYAUc30U8JMKI=
-github.com/MarkRosemaker/golangci-json v0.0.0-20261220110823-8280c27bc6fd/go.mod h1:V7Ml8jrYXfU2gfHCnvBhJfaYYKwZrXKwVagw02Bzy80=
+github.com/MarkRosemaker/ghrepo v0.0.0-20261220170634-cbc63f3de2a2 h1:yL4rv4A9nl+0U8IBcZEmn1sIh3BllBv+LHeGXOU8NX0=
+github.com/MarkRosemaker/ghrepo v0.0.0-20261220170634-cbc63f3de2a2/go.mod h1:T3rOiBtDU3qO1OzTtoYCgTHCwJnT4Entx2oCxEfyeKI=
+github.com/MarkRosemaker/golangci-json v0.0.0-20261220170640-74a1c380f8ac h1:xLyjm+9eQBpljgye6EsTDL6s9fCK9Lga31wrnf71VOY=
+github.com/MarkRosemaker/golangci-json v0.0.0-20261220170640-74a1c380f8ac/go.mod h1:V7Ml8jrYXfU2gfHCnvBhJfaYYKwZrXKwVagw02Bzy80=
 github.com/Masterminds/semver/v3 v3.5.0 h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAwZ/2OOE=
 github.com/Masterminds/semver/v3 v3.5.0/go.mod h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM=
 github.com/Microsoft/go-winio v0.6.4 h1:kJF2pamtYCWXf0xAT8sAkwKC0pMl2HYBrRPHAqyUc+g=
