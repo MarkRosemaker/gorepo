@@ -1,4 +1,4 @@
-# github.com/MarkRosemaker/ghrepo v0.0.0-20261220170634-cbc63f3de2a2
+# github.com/MarkRosemaker/ghrepo v0.0.0-20261222223117-b5c2939335c5
 ## explicit; go 1.26.0
 github.com/MarkRosemaker/ghrepo
 # github.com/MarkRosemaker/golangci-json v0.0.0-20261221050935-5e1de03ce94e

@@ -30,6 +30,18 @@ func (r Repository) GolangCILintWithLinters(ctx context.Context, fix bool, setti
 	return r.golangCILint(ctx, fix, &settings)
 }
 
+// lintMemLimit is golangci-lint's GOMEMLIMIT: on go-api-libs/openai's generated code it halves the peak, 5.2 GB to 2.6 GB.
+const lintMemLimit = "2GiB"
+
+// lintEnv sets lintMemLimit for golangci-lint, unless the environment sets GOMEMLIMIT itself.
+func lintEnv() []string {
+	if _, ok := os.LookupEnv("GOMEMLIMIT"); ok {
+		return nil
+	}
+
+	return []string{"GOMEMLIMIT=" + lintMemLimit}
+}
+
 func (r Repository) golangCILint(ctx context.Context, fix bool, linters *config.Linters) error {
 	// waits for another golangci-lint on this machine rather than giving up after five seconds
 	args := []string{"run", "--allow-serial-runners"}
@@ -52,7 +64,7 @@ func (r Repository) golangCILint(ctx context.Context, fix bool, linters *config.
 		args = append(args, "-c", tmp.Name())
 	}
 
-	if _, err := r.ExecCommand(ctx, "golangci-lint", args...); err != nil {
+	if _, err := r.ExecCommandEnv(ctx, lintEnv(), "golangci-lint", args...); err != nil {
 		const noPackagesMsg = "level=error msg=\"Running error: context loading failed: no go files to analyze: running `go mod tidy` may solve the problem\""
 		if execErr := (ghrepo.ExecError{}); errors.As(err, &execErr) &&
 			execErr.Out == noPackagesMsg {

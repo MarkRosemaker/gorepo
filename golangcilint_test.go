@@ -4,6 +4,7 @@ import (
 	"errors"
 	"os"
 	"os/exec"
+	"path/filepath"
 	"strings"
 	"testing"
 
@@ -120,5 +121,45 @@ func TestGolangCILintFix(t *testing.T) {
 
 	if err := repo.GolangCILint(t.Context()); err != nil {
 		t.Errorf("after fix: %v", err)
+	}
+}
+
+// fakeLinter puts a golangci-lint first on PATH that fails, saying the GOMEMLIMIT it was run with.
+func fakeLinter(t *testing.T) {
+	t.Helper()
+
+	dir := t.TempDir()
+	script := "#!/bin/sh\necho \"GOMEMLIMIT=$GOMEMLIMIT\"\nexit 1\n"
+
+	if err := os.WriteFile(filepath.Join(dir, "golangci-lint"), []byte(script), 0o755); err != nil {
+		t.Fatal(err)
+	}
+
+	t.Setenv("PATH", dir+string(os.PathListSeparator)+os.Getenv("PATH"))
+}
+
+func TestGolangCILint_MemoryLimit(t *testing.T) {
+	fakeLinter(t)
+
+	repo := newTestRepo(t)
+
+	for _, tc := range []struct{ name, set, want string }{
+		{"unset", "", "GOMEMLIMIT=2GiB"},
+		{"set", "3GiB", "GOMEMLIMIT=3GiB"},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			t.Setenv("GOMEMLIMIT", tc.set)
+
+			if tc.set == "" {
+				if err := os.Unsetenv("GOMEMLIMIT"); err != nil {
+					t.Fatal(err)
+				}
+			}
+
+			err := repo.GolangCILint(t.Context())
+			if execErr, ok := errors.AsType[ghrepo.ExecError](err); !ok || execErr.Out != tc.want {
+				t.Errorf("golangci-lint ran with %v, want %s", err, tc.want)
+			}
+		})
 	}
 }

@@ -1,5 +1,5 @@
-github.com/MarkRosemaker/ghrepo v0.0.0-20261220170634-cbc63f3de2a2 h1:yL4rv4A9nl+0U8IBcZEmn1sIh3BllBv+LHeGXOU8NX0=
-github.com/MarkRosemaker/ghrepo v0.0.0-20261220170634-cbc63f3de2a2/go.mod h1:T3rOiBtDU3qO1OzTtoYCgTHCwJnT4Entx2oCxEfyeKI=
+github.com/MarkRosemaker/ghrepo v0.0.0-20261222223117-b5c2939335c5 h1:Cgvm2os8WXRll1t/J+wc+c0xgwgl6+FJWpuk2jgEW5o=
+github.com/MarkRosemaker/ghrepo v0.0.0-20261222223117-b5c2939335c5/go.mod h1:T3rOiBtDU3qO1OzTtoYCgTHCwJnT4Entx2oCxEfyeKI=
 github.com/MarkRosemaker/golangci-json v0.0.0-20261221050935-5e1de03ce94e h1:6pyWtKkDCmNq/QT1E6GunJkFZlWob23s4F2dMLlLw78=
 github.com/MarkRosemaker/golangci-json v0.0.0-20261221050935-5e1de03ce94e/go.mod h1:k4CkgpHVku6WBneDbN/+kNzsOC4c+byl91YCcmwfR2g=
 github.com/Masterminds/semver/v3 v3.5.0 h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAwZ/2OOE=
