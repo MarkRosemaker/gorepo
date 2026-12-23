@@ -1,7 +1,7 @@
-# github.com/MarkRosemaker/ghrepo v0.0.0-20261220170634-cbc63f3de2a2
+# github.com/MarkRosemaker/ghrepo v0.0.0-20261222230542-4edcb762d84e
 ## explicit; go 1.26.0
 github.com/MarkRosemaker/ghrepo
-# github.com/MarkRosemaker/golangci-json v0.0.0-20261221050935-5e1de03ce94e
+# github.com/MarkRosemaker/golangci-json v0.0.0-20261222230618-13ae19600152
 ## explicit; go 1.27.0
 github.com/MarkRosemaker/golangci-json
 # github.com/Masterminds/semver/v3 v3.5.0
