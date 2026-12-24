@@ -99,6 +99,21 @@ func TestGolangCILintWithLinters(t *testing.T) {
 	}
 }
 
+// The config is in the temporary directory, but the path of an exclusion is one in the repository.
+func TestGolangCILintWithLinters_ExcludesPath(t *testing.T) {
+	repo := lintRepo(t)
+
+	if err := repo.GolangCILintWithLinters(t.Context(), false, config.Linters{
+		Default: config.GroupNone,
+		Enable:  []string{"godot"},
+		Exclusions: config.LinterExclusions{Rules: []config.ExcludeRule{
+			{Path: `^lib\.go$`, Linters: []string{"godot"}},
+		}},
+	}); err != nil {
+		t.Errorf("lib.go is excluded: %v", err)
+	}
+}
+
 // Without explicit linters, the repository's own configuration applies.
 func TestGolangCILintFix(t *testing.T) {
 	repo := lintRepo(t)
